@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Psychological Notes</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f8f8f8;
+      margin: 40px;
+      color: #222;
+    }
+    .container {
+      max-width: 800px;
+      margin: auto;
+      background: #fff;
+      padding: 30px;
+      border-radius: 8px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+    h1, h2 {
+      color: #333;
+    }
+    .note {
+      margin-top: 20px;
+      line-height: 1.6;
+    }
+    .quote {
+      font-style: italic;
+      background: #f0f0f0;
+      padding: 10px 15px;
+      border-left: 4px solid #888;
+      margin: 15px 0;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Psychological Notes</h1>
+    <h2>Patient: Jack Murozov</h2>
+    <div class="note">
+      <p><strong>Observations:</strong></p>
+      <p>The patient appears disoriented and confused. He reports:</p>
+      <div class="quote">
+        “The day I lost her, I remember going out into the forest to drink until I heard a baby crying, and suddenly I found a door that started moving away with every step I took until it disappeared. I never understood why that happened.”
+      </div>
+      <p><strong>Assessment:</strong> Referred to psychiatry for possible hallucinations and delusions, likely exacerbated by trauma.</p>
+    </div>
+  </div>
+</body>
+</html>
